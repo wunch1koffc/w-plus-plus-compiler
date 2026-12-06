@@ -1,0 +1,11 @@
+add time;
+
+string username = "";
+print("Enter your full name: ");
+getline(username);
+
+output("Loading profile for " + username + "...");
+sleep(1000);
+output("Done!");
+
+return success;
