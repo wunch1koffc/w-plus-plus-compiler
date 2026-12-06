@@ -1,0 +1,4 @@
+int32 x = 10;
+output(addr(x));
+
+return success;

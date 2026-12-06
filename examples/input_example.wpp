@@ -1,0 +1,8 @@
+float64 a;
+float64 b = 40.214;
+
+input(a);
+
+float64 result = b - a;
+
+output(result);

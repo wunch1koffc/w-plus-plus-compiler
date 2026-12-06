@@ -1,0 +1,6 @@
+add vector;
+
+vector<int32> numbers = {10, 20, 30};
+output(numbers[0]);
+
+return success;
