@@ -1,0 +1,16 @@
+add vector;
+
+func int32 multiply(int32 x, int32 y) {
+    return x * y;
+}
+
+vector<int32> numbers = {10, 20, 30};
+push(numbers, 40);
+
+output("Vector length:");
+output(len(numbers));
+
+output("First * Last element:");
+output(multiply(numbers[0], numbers[3]));
+
+return success;
