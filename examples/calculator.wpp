@@ -1,0 +1,24 @@
+float64 a = 0;
+float64 b = 0;
+
+print("Enter first number: ");
+input(a);
+
+print("Enter second number: ");
+input(b);
+
+output("Sum:");
+output(a + b);
+
+output("Product:");
+output(a * b);
+
+if (b != 0) {
+    output("Division:");
+    output(a / b);
+}
+else {
+    output("Cannot divide by zero!");
+}
+
+return success;
