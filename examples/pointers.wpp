@@ -1,0 +1,14 @@
+int32 value = 42;
+int32* ptr = &value;
+
+output("Value:");
+output(value);
+
+output("Memory address:");
+output(addr(value));
+
+*ptr = 100;
+output("New value via pointer:");
+output(value);
+
+return success;
