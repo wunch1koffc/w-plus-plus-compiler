@@ -1,0 +1,28 @@
+add file;
+add time;
+
+string filename = "log.txt";
+
+std::ofstream writer(filename);
+if (writer.is_open()) {
+    writer << "W++ v1.0.0 Log Entry #1\n";
+    writer << "Status: OK\n";
+    writer.close();
+    output("Saved data to ", filename);
+}
+else {
+    output("Failed to open file for writing.");
+    return failure;
+}
+
+sleep(300);
+
+std::ifstream reader(filename);
+string line;
+output("\n--- Reading file content ---");
+while (std::getline(reader, line)) {
+    output("> ", line);
+}
+reader.close();
+
+return success;
