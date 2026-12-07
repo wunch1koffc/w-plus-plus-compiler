@@ -1,0 +1,34 @@
+add random;
+add time;
+
+srand((unsigned int)time(null));
+int32 secret = (rand() % 100) + 1;
+int32 guess = 0;
+int32 attempts = 0;
+
+output("=== Guess the Number (1 to 100) ===");
+
+while (true) {
+    print("Your guess: ");
+    input(guess);
+
+    if (guess < 1 or guess > 100) {
+        output("Please enter a number between 1 and 100!");
+        continue;
+    }
+
+    attempts++;
+
+    if (guess < secret) {
+        output("Too low!");
+    }
+    else if (guess > secret) {
+        output("Too high!");
+    }
+    else {
+        output("Correct! You guessed ", secret, " in ", attempts, " attempts.");
+        break;
+    }
+}
+
+return success;
