@@ -1,0 +1,22 @@
+add vector;
+add map;
+
+vector<string> words;
+push(words, "wpp");
+push(words, "cpp");
+push(words, "code");
+push(words, "wpp");
+push(words, "compiler");
+push(words, "wpp");
+
+map<string, int32> freq;
+
+foreach (word in words) {
+    freq[word]++;
+}
+
+output("Frequency of 'wpp': ", freq["wpp"]);
+output("Frequency of 'cpp': ", freq["cpp"]);
+output("Frequency of 'compiler': ", freq["compiler"]);
+
+return success;
