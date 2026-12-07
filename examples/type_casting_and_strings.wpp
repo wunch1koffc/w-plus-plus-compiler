@@ -1,0 +1,26 @@
+string rawAge;
+string rawHeight;
+
+print("Enter your age: ");
+getline(rawAge);
+
+print("Enter your height in meters (e.g. 1.78): ");
+getline(rawHeight);
+
+int32 age = to_int(rawAge);
+float64 height = to_float(rawHeight);
+
+string summary = "User is " + to_string(age) + " y.o. and " + to_string(height) + "m tall.";
+output(summary);
+
+if (age < 18) {
+    output("Status: Minor");
+}
+else if (age >= 18 and age < 65) {
+    output("Status: Adult");
+}
+else {
+    output("Status: Senior");
+}
+
+return success;
