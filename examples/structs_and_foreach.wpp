@@ -1,0 +1,33 @@
+add vector;
+
+struct Student {
+    string name;
+    int32 age;
+    float64 gpa;
+};
+
+func void printStudent(Student s) {
+    output("Name: ", s.name, " | Age: ", s.age, " | GPA: ", s.gpa);
+}
+
+vector<Student> group;
+
+Student s1;
+s1.name = "Alex";
+s1.age = 19;
+s1.gpa = 4.8;
+
+Student s2;
+s2.name = "Maria";
+s2.age = 20;
+s2.gpa = 4.95;
+
+push(group, s1);
+push(group, s2);
+
+output("=== Group List (Total: ", len(group), ") ===");
+foreach (Student st in group) {
+    printStudent(st);
+}
+
+return success;
